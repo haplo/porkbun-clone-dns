@@ -1,0 +1,11 @@
+[project]
+name = "porkbun-clone-dns"
+version = "0.1.0"
+description = "Clone DNS records from a source domain to a Porkbun target domain"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "dnspython>=2.8.0",
+    "porkbun-api>=2.0.1",
+    "requests>=2.31",
+]
