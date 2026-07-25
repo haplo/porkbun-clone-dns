@@ -2,7 +2,7 @@
 
 A CLI tool that copies DNS records from a source domain (at any DNS provider) to a target domain on [Porkbun](https://porkbun.com). It reads source records via BIND zone files, AXFR zone transfers, or direct DNS queries, then creates or updates them on Porkbun.
 
-# Disclaimer
+## Disclaimer
 
 This package is not related to or developed by Porkbun. No relationship between the developer of this package and Porkbun exists.
 
